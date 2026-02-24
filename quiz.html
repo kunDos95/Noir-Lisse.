@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Create Your Custom Scent | Noir Lisse</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="quiz-container">
+
+  <h1>Create Your Custom Scent ✨</h1>
+
+  <div class="progress-container">
+    <div id="progressBar"></div>
+  </div>
+
+  <div class="quiz-card">
+
+    <!-- QUESTION 1 -->
+    <div class="question">
+      <p>1. What helps you relax the most?</p>
+      <label><input type="radio" name="q1" value="calm"><span>Soft music and quiet time</span></label>
+      <label><input type="radio" name="q1" value="romantic"><span>Warm hugs and cozy space</span></label>
+      <label><input type="radio" name="q1" value="fresh"><span>Fresh air and open windows</span></label>
+    </div>
+
+    <!-- QUESTION 2 -->
+    <div class="question">
+      <p>2. Your ideal weekend feels like:</p>
+      <label><input type="radio" name="q2" value="calm"><span>Staying home and recharging</span></label>
+      <label><input type="radio" name="q2" value="romantic"><span>Café hopping with someone special</span></label>
+      <label><input type="radio" name="q2" value="fresh"><span>Outdoor activities and sunshine</span></label>
+    </div>
+
+    <!-- QUESTION 3 -->
+    <div class="question">
+      <p>3. When you're stressed, you:</p>
+      <label><input type="radio" name="q3" value="calm"><span>Need silence</span></label>
+      <label><input type="radio" name="q3" value="romantic"><span>Want emotional comfort</span></label>
+      <label><input type="radio" name="q3" value="fresh"><span>Go for a walk</span></label>
+    </div>
+
+    <!-- QUESTION 4 -->
+    <div class="question">
+      <p>4. Pick a vibe:</p>
+      <label><input type="radio" name="q4" value="calm"><span>Peaceful & minimal</span></label>
+      <label><input type="radio" name="q4" value="romantic"><span>Soft & dreamy</span></label>
+      <label><input type="radio" name="q4" value="fresh"><span>Bright & energetic</span></label>
+    </div>
+
+    <!-- QUESTION 5 -->
+    <div class="question">
+      <p>5. Choose a color:</p>
+      <label><input type="radio" name="q5" value="calm"><span>Sage green</span></label>
+      <label><input type="radio" name="q5" value="romantic"><span>Blush pink</span></label>
+      <label><input type="radio" name="q5" value="fresh"><span>Sky blue</span></label>
+    </div>
+
+    <!-- QUESTION 6 -->
+    <div class="question">
+      <p>6. Your personality is:</p>
+      <label><input type="radio" name="q6" value="calm"><span>Gentle & thoughtful</span></label>
+      <label><input type="radio" name="q6" value="romantic"><span>Warm & emotional</span></label>
+      <label><input type="radio" name="q6" value="fresh"><span>Active & optimistic</span></label>
+    </div>
+
+    <!-- QUESTION 7 -->
+    <div class="question">
+      <p>7. Your favorite weather:</p>
+      <label><input type="radio" name="q7" value="calm"><span>Rainy and cool</span></label>
+      <label><input type="radio" name="q7" value="romantic"><span>Sunset glow</span></label>
+      <label><input type="radio" name="q7" value="fresh"><span>Sunny and breezy</span></label>
+    </div>
+
+    <!-- QUESTION 8 -->
+    <div class="question">
+      <p>8. Pick a place:</p>
+      <label><input type="radio" name="q8" value="calm"><span>Forest retreat</span></label>
+      <label><input type="radio" name="q8" value="romantic"><span>Flower garden</span></label>
+      <label><input type="radio" name="q8" value="fresh"><span>Seaside</span></label>
+    </div>
+
+    <!-- QUESTION 9 -->
+    <div class="question">
+      <p>9. Your energy right now:</p>
+      <label><input type="radio" name="q9" value="calm"><span>Drained</span></label>
+      <label><input type="radio" name="q9" value="romantic"><span>Emotional</span></label>
+      <label><input type="radio" name="q9" value="fresh"><span>Restless</span></label>
+    </div>
+
+    <!-- QUESTION 10 -->
+    <div class="question">
+      <p>10. You want your scent to make you feel:</p>
+      <label><input type="radio" name="q10" value="calm"><span>Peaceful</span></label>
+      <label><input type="radio" name="q10" value="romantic"><span>Loved</span></label>
+      <label><input type="radio" name="q10" value="fresh"><span>Refreshed</span></label>
+    </div>
+
+    <br>
+    <button onclick="calculateResult()">See My Result</button>
+
+  <div id="result-section">
+  <h2 id="result-title"></h2>
+  <p id="result-text"></p>
+  <br>
+  <a href="index.html" class="btn">Back to Home</a>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
